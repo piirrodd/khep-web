@@ -311,7 +311,7 @@ document.getElementById("form").addEventListener("submit", e => {
 document.getElementById("boletin").addEventListener("submit", e => {
   e.preventDefault();
   const correo = new FormData(e.target).get("correo");
-  location.href = `mailto:estudiokhep@gmail.com?subject=${encodeURIComponent("Suscripción al newsletter")}&body=${encodeURIComponent("Quiero suscribirme con el correo: " + correo)}`;
+  location.href = `mailto:agenciakhep@gmail.com?subject=${encodeURIComponent("Suscripción al newsletter")}&body=${encodeURIComponent("Quiero suscribirme con el correo: " + correo)}`;
 });
 document.getElementById("anio").textContent = new Date().getFullYear();
 </script>
